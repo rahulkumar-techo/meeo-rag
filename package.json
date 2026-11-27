@@ -1,0 +1,47 @@
+{
+  "name": "meeo-rag",
+  "version": "1.0.0",
+  "description": "Modular Retrieval-Augmented Generation (RAG) API built with Fastify and TypeScript",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "seed": "tsx src/scripts/seed.ts",
+    "sync:db": "tsx src/scripts/syncDb.ts",
+    "test:rag": "tsx src/scripts/testRag.ts",
+    "test": "tsx --test tests/**/*.test.ts"
+  },
+  "keywords": [
+    "fastify",
+    "typescript",
+    "rag",
+    "gemini",
+    "pgvector"
+  ],
+  "author": "Rahul Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^2.30.0",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@types/node-cron": "^3.0.11",
+    "dotenv": "^17.3.1",
+    "fastify": "^5.2.1",
+    "node-cron": "^4.6.0",
+    "p-debounce": "^6.0.0",
+    "pg": "^8.13.3",
+    "pgvector": "^0.2.0",
+    "prisma": "^7.10.1"
+  },
+  "devDependencies": {
+    "@types/mustache": "^4.2.6",
+    "@types/node": "^22.13.9",
+    "@types/pg": "^8.11.11",
+    "mustache": "^4.2.0",
+    "pino-pretty": "^13.2.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
